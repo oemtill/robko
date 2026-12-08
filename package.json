@@ -1,0 +1,16 @@
+{
+  "name": "roblox-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small Roblox username, avatar, and public-presence lookup website",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
